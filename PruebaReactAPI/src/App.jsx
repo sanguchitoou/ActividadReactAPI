@@ -1,9 +1,9 @@
 //Importamos React Router
 import { BrowserRouter as Router, Routes, Route } from 'react-router'
 //Importamos las páginas que utilizaremos
-import Home from './pages/Home'
+import Home from './screens/Home.jsx'
 import Login from './screens/Login.jsx'
-import Products from './pages/Products'
+import Products from './screens/CRUD.jsx'
 
 //Creamos la función
 function App() {
@@ -20,4 +20,5 @@ function App() {
   )
 }
 
+//La exportamosa
 export default App
